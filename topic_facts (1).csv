@@ -1,0 +1,97 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Normalization,"First Normal Form (1NF) requires that every column holds atomic, indivisible values.",Easy
+F002,DBMS,Normalization,Second Normal Form (2NF) removes partial dependency of non-key attributes on part of a composite primary key.,Medium
+F003,DBMS,Normalization,Third Normal Form (3NF) removes transitive dependency between non-key attributes.,Medium
+F004,DBMS,Normalization,"Boyce-Codd Normal Form (BCNF) requires that for every functional dependency X -> Y, X must be a superkey.",Hard
+F005,DBMS,Normalization,A candidate key is a minimal set of attributes that uniquely identifies every tuple in a relation.,Medium
+F006,DBMS,Normalization,A foreign key in one table refers to the primary key of another table to enforce referential integrity.,Easy
+F007,DBMS,Normalization,Fourth Normal Form (4NF) removes multivalued dependencies from a relation that is already in BCNF.,Hard
+F008,DBMS,Normalization,Denormalization deliberately adds redundancy to a database to improve read performance.,Medium
+F009,DBMS,SQL,The SELECT statement is used to retrieve rows from one or more tables.,Easy
+F010,DBMS,SQL,"The WHERE clause filters rows before grouping, while the HAVING clause filters groups after aggregation.",Medium
+F011,DBMS,SQL,An INNER JOIN returns only the rows that have matching values in both tables.,Easy
+F012,DBMS,SQL,"A LEFT JOIN returns all rows from the left table and matching rows from the right table, with NULL where no match exists.",Medium
+F013,DBMS,SQL,The GROUP BY clause groups rows that share the same values so aggregate functions like COUNT and SUM can be applied.,Medium
+F014,DBMS,SQL,"The DELETE command is a DML statement, whereas DROP and TRUNCATE are DDL statements.",Hard
+F015,DBMS,SQL,The PRIMARY KEY constraint ensures that column values are unique and cannot be NULL.,Easy
+F016,DBMS,SQL,An index speeds up data retrieval and is commonly implemented using a B-tree structure.,Medium
+F017,DBMS,Transactions,"ACID stands for Atomicity, Consistency, Isolation and Durability.",Easy
+F018,DBMS,Transactions,Atomicity ensures that a transaction is executed completely or not at all.,Easy
+F019,DBMS,Transactions,Durability guarantees that committed changes survive system failures.,Medium
+F020,DBMS,Transactions,The COMMIT command makes all changes of the current transaction permanent.,Easy
+F021,DBMS,Transactions,The ROLLBACK command undoes changes made by the current transaction.,Easy
+F022,DBMS,Transactions,A deadlock in a database occurs when two transactions each wait for a lock held by the other.,Medium
+F023,DBMS,Transactions,The Two-Phase Locking (2PL) protocol has a growing phase and a shrinking phase to ensure serializability.,Hard
+F024,DBMS,Transactions,A dirty read occurs when a transaction reads data written by another uncommitted transaction.,Hard
+F025,OS,Process Management,A process is a program in execution.,Easy
+F026,OS,Process Management,"The Process Control Block (PCB) stores information such as process state, program counter and CPU registers.",Medium
+F027,OS,Process Management,"The five-state process model includes New, Ready, Running, Waiting and Terminated.",Medium
+F028,OS,Process Management,"A thread is the smallest unit of CPU execution, and threads of the same process share the code and data sections.",Medium
+F029,OS,Process Management,The fork() system call creates a new child process in Unix-like systems.,Easy
+F030,OS,Process Management,A context switch saves the state of the running process and loads the state of the next process.,Medium
+F031,OS,Process Management,A zombie process has finished execution but still has an entry in the process table until its parent reads its exit status.,Hard
+F032,OS,Process Management,An orphan process is a running process whose parent has terminated and which is then adopted by the init process.,Hard
+F033,OS,Memory Management,Paging divides physical memory into fixed-size blocks called frames and logical memory into blocks called pages.,Medium
+F034,OS,Memory Management,"Segmentation divides a program into variable-sized logical units such as code, data and stack.",Medium
+F035,OS,Memory Management,A page fault occurs when a process accesses a page that is not currently loaded in main memory.,Easy
+F036,OS,Memory Management,Thrashing occurs when a system spends more time swapping pages than executing processes.,Medium
+F037,OS,Memory Management,Virtual memory allows execution of programs that are larger than the available physical memory.,Easy
+F038,OS,Memory Management,The Least Recently Used (LRU) algorithm replaces the page that has not been used for the longest time.,Medium
+F039,OS,Memory Management,Belady's anomaly is the situation where increasing the number of frames increases the number of page faults in FIFO page replacement.,Hard
+F040,OS,Memory Management,The Translation Lookaside Buffer (TLB) is a small cache that stores recent page table entries.,Hard
+F041,OS,Scheduling and Deadlocks,First Come First Served (FCFS) scheduling executes processes in the order of their arrival.,Easy
+F042,OS,Scheduling and Deadlocks,Shortest Job First (SJF) scheduling gives the minimum average waiting time for a given set of processes.,Medium
+F043,OS,Scheduling and Deadlocks,Round Robin scheduling assigns each process a fixed time slice called a time quantum.,Easy
+F044,OS,Scheduling and Deadlocks,"The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption and circular wait.",Medium
+F045,OS,Scheduling and Deadlocks,The Banker's algorithm is used for deadlock avoidance by checking whether the system stays in a safe state.,Hard
+F046,OS,Scheduling and Deadlocks,"Starvation can be solved by aging, which gradually increases the priority of waiting processes.",Hard
+F047,OS,Scheduling and Deadlocks,A semaphore is a synchronization variable that is accessed only through the wait and signal operations.,Medium
+F048,OS,Scheduling and Deadlocks,A mutex allows only one thread at a time to enter a critical section.,Easy
+F049,Computer Networks,OSI and TCP/IP,"The OSI model has 7 layers, from the Physical layer up to the Application layer.",Easy
+F050,Computer Networks,OSI and TCP/IP,The Network layer of the OSI model is responsible for routing packets using IP addresses.,Medium
+F051,Computer Networks,OSI and TCP/IP,"The Transport layer provides end-to-end communication, and its main protocols are TCP and UDP.",Medium
+F052,Computer Networks,OSI and TCP/IP,TCP is a connection-oriented protocol that uses a three-way handshake to establish a connection.,Medium
+F053,Computer Networks,OSI and TCP/IP,UDP is a connectionless protocol that does not guarantee delivery of packets.,Easy
+F054,Computer Networks,OSI and TCP/IP,The Data Link layer uses MAC addresses to deliver frames within the same network.,Medium
+F055,Computer Networks,OSI and TCP/IP,"The TCP/IP model has 4 layers: Link, Internet, Transport and Application.",Medium
+F056,Computer Networks,OSI and TCP/IP,"The Presentation layer handles data translation, encryption and compression.",Hard
+F057,Computer Networks,Protocols and Ports,"HTTP uses port 80 by default, while HTTPS uses port 443.",Easy
+F058,Computer Networks,Protocols and Ports,SSH is used for secure remote login and runs on port 22.,Easy
+F059,Computer Networks,Protocols and Ports,DNS translates domain names into IP addresses and mainly uses port 53.,Easy
+F060,Computer Networks,Protocols and Ports,SMTP is used to send emails and uses port 25 by default.,Medium
+F061,Computer Networks,Protocols and Ports,FTP uses port 21 for its control connection.,Medium
+F062,Computer Networks,Protocols and Ports,DHCP automatically assigns IP addresses to devices on a network.,Easy
+F063,Computer Networks,Protocols and Ports,ARP maps an IP address to a MAC address on a local network.,Medium
+F064,Computer Networks,Protocols and Ports,ICMP is used by the ping command to report errors and test connectivity.,Hard
+F065,Computer Networks,IP Addressing,"An IPv4 address is 32 bits long, while an IPv6 address is 128 bits long.",Easy
+F066,Computer Networks,IP Addressing,Class A IPv4 addresses have a first octet in the range 1 to 126.,Medium
+F067,Computer Networks,IP Addressing,The IPv4 address 127.0.0.1 is the loopback address used to test the local machine.,Medium
+F068,Computer Networks,IP Addressing,A subnet mask of 255.255.255.0 is equal to the prefix /24.,Medium
+F069,Computer Networks,IP Addressing,The address range 192.168.0.0 to 192.168.255.255 is reserved for private networks and is not routed on the internet.,Medium
+F070,Computer Networks,IP Addressing,NAT translates private IP addresses to a public IP address at the router.,Medium
+F071,Computer Networks,IP Addressing,A /24 network provides 254 usable host addresses.,Hard
+F072,Computer Networks,IP Addressing,Class B IPv4 addresses have a first octet in the range 128 to 191.,Hard
+F073,Data Structures,Stacks and Queues,A stack follows the Last In First Out (LIFO) principle.,Easy
+F074,Data Structures,Stacks and Queues,A queue follows the First In First Out (FIFO) principle.,Easy
+F075,Data Structures,Stacks and Queues,The push operation adds an element to the top of a stack.,Easy
+F076,Data Structures,Stacks and Queues,Pushing an element onto a full stack causes a condition called stack overflow.,Medium
+F077,Data Structures,Stacks and Queues,A circular queue reuses empty space by connecting the rear of the queue back to the front.,Medium
+F078,Data Structures,Stacks and Queues,A deque (double-ended queue) allows insertion and deletion at both ends.,Medium
+F079,Data Structures,Stacks and Queues,A priority queue is commonly implemented using a binary heap.,Hard
+F080,Data Structures,Stacks and Queues,Stacks are used to evaluate postfix expressions and to manage function calls through the call stack.,Medium
+F081,Data Structures,Trees,A binary tree is a tree in which each node has at most 2 children.,Easy
+F082,Data Structures,Trees,In-order traversal of a binary search tree visits the nodes in sorted ascending order.,Medium
+F083,Data Structures,Trees,A binary search tree stores smaller keys in the left subtree and larger keys in the right subtree.,Easy
+F084,Data Structures,Trees,"An AVL tree is a self-balancing binary search tree where the balance factor of every node is -1, 0 or 1.",Hard
+F085,Data Structures,Trees,Searching in a balanced binary search tree takes O(log n) time.,Medium
+F086,Data Structures,Trees,"Pre-order traversal visits the root first, then the left subtree and then the right subtree.",Medium
+F087,Data Structures,Trees,A heap is a complete binary tree that satisfies the heap property.,Medium
+F088,Data Structures,Trees,A B-tree is a self-balancing tree widely used in databases and file systems.,Hard
+F089,Data Structures,Sorting and Searching,Binary search works on a sorted array and has a time complexity of O(log n).,Easy
+F090,Data Structures,Sorting and Searching,Bubble sort repeatedly swaps adjacent elements that are in the wrong order and has a worst-case complexity of O(n^2).,Medium
+F091,Data Structures,Sorting and Searching,Merge sort uses the divide and conquer approach and has a time complexity of O(n log n) in all cases.,Medium
+F092,Data Structures,Sorting and Searching,Quick sort has a worst-case time complexity of O(n^2) but an average case of O(n log n).,Hard
+F093,Data Structures,Sorting and Searching,Insertion sort is efficient for small or nearly sorted data sets.,Medium
+F094,Data Structures,Sorting and Searching,Heap sort has a time complexity of O(n log n) and sorts in place.,Hard
+F095,Data Structures,Sorting and Searching,Linear search checks each element one by one and has a time complexity of O(n).,Easy
+F096,Data Structures,Sorting and Searching,"Merge sort is a stable sorting algorithm, whereas quick sort is generally not stable.",Hard
